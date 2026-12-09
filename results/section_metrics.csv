@@ -1,0 +1,17 @@
+held_out_section,model,regions,invasive,auroc,average_precision,balanced_accuracy
+PD9694a,Training prevalence,22,14,0.5,0.63636364,0.5
+PD9694a,Coordinates only,22,14,0.58928571,0.78062834,0.58928571
+PD9694a,Area + nuclei count,22,14,1,1,1
+PD9694a,Geometry + nuclei count,22,14,1,1,0.9375
+PD9694a,Expression logistic,22,14,0.73214286,0.82167485,0.6875
+PD9694a,Expression neural,22,14,0.70535714,0.79148778,0.75
+PD9694a,Spatial graph neural,22,14,0.74107143,0.82608412,0.6875
+PD9694a,Shuffled graph neural,22,14,0.74107143,0.84577919,0.6875
+PD9694c,Training prevalence,36,19,0.5,0.52777778,0.5
+PD9694c,Coordinates only,36,19,0.51083591,0.59925428,0.43962848
+PD9694c,Area + nuclei count,36,19,0.94117647,0.93667349,0.85294118
+PD9694c,Geometry + nuclei count,36,19,0.91640867,0.91959427,0.82352941
+PD9694c,Expression logistic,36,19,0.6873065,0.67266108,0.66563467
+PD9694c,Expression neural,36,19,0.69349845,0.70232615,0.63931889
+PD9694c,Spatial graph neural,36,19,0.6625387,0.65568379,0.58359133
+PD9694c,Shuffled graph neural,36,19,0.69659443,0.67900981,0.68885449

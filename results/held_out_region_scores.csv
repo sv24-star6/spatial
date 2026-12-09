@@ -1,0 +1,465 @@
+held_out_section,region,model,invasive,probability
+PD9694a,0,Training prevalence,0,0.52777778
+PD9694a,22,Training prevalence,0,0.52777778
+PD9694a,16,Training prevalence,0,0.52777778
+PD9694a,15,Training prevalence,0,0.52777778
+PD9694a,3,Training prevalence,0,0.52777778
+PD9694a,4,Training prevalence,0,0.52777778
+PD9694a,17,Training prevalence,0,0.52777778
+PD9694a,5,Training prevalence,0,0.52777778
+PD9694a,14_2,Training prevalence,1,0.52777778
+PD9694a,24_1,Training prevalence,1,0.52777778
+PD9694a,25_3,Training prevalence,1,0.52777778
+PD9694a,13_2,Training prevalence,1,0.52777778
+PD9694a,12_3,Training prevalence,1,0.52777778
+PD9694a,11_1,Training prevalence,1,0.52777778
+PD9694a,12_1,Training prevalence,1,0.52777778
+PD9694a,13_3,Training prevalence,1,0.52777778
+PD9694a,11_2,Training prevalence,1,0.52777778
+PD9694a,12_2,Training prevalence,1,0.52777778
+PD9694a,11_4,Training prevalence,1,0.52777778
+PD9694a,10_3,Training prevalence,1,0.52777778
+PD9694a,10_4,Training prevalence,1,0.52777778
+PD9694a,10_1,Training prevalence,1,0.52777778
+PD9694a,0,Coordinates only,0,0.39906581
+PD9694a,22,Coordinates only,0,0.40599239
+PD9694a,16,Coordinates only,0,0.59466105
+PD9694a,15,Coordinates only,0,0.59972783
+PD9694a,3,Coordinates only,0,0.58207944
+PD9694a,4,Coordinates only,0,0.58418802
+PD9694a,17,Coordinates only,0,0.55083813
+PD9694a,5,Coordinates only,0,0.62141526
+PD9694a,14_2,Coordinates only,1,0.67177092
+PD9694a,24_1,Coordinates only,1,0.55100439
+PD9694a,25_3,Coordinates only,1,0.46244991
+PD9694a,13_2,Coordinates only,1,0.535303
+PD9694a,12_3,Coordinates only,1,0.64303538
+PD9694a,11_1,Coordinates only,1,0.60346892
+PD9694a,12_1,Coordinates only,1,0.65393221
+PD9694a,13_3,Coordinates only,1,0.50005444
+PD9694a,11_2,Coordinates only,1,0.61390625
+PD9694a,12_2,Coordinates only,1,0.63002942
+PD9694a,11_4,Coordinates only,1,0.58672289
+PD9694a,10_3,Coordinates only,1,0.50925926
+PD9694a,10_4,Coordinates only,1,0.52496271
+PD9694a,10_1,Coordinates only,1,0.5338099
+PD9694a,0,Area + nuclei count,0,0.011579533
+PD9694a,22,Area + nuclei count,0,0.040548295
+PD9694a,16,Area + nuclei count,0,0.061583378
+PD9694a,15,Area + nuclei count,0,0.10152125
+PD9694a,3,Area + nuclei count,0,0.1589003
+PD9694a,4,Area + nuclei count,0,0.049726732
+PD9694a,17,Area + nuclei count,0,0.066626298
+PD9694a,5,Area + nuclei count,0,0.33357045
+PD9694a,14_2,Area + nuclei count,1,0.66038244
+PD9694a,24_1,Area + nuclei count,1,0.64913825
+PD9694a,25_3,Area + nuclei count,1,0.67258162
+PD9694a,13_2,Area + nuclei count,1,0.85515577
+PD9694a,12_3,Area + nuclei count,1,0.91826064
+PD9694a,11_1,Area + nuclei count,1,0.66932281
+PD9694a,12_1,Area + nuclei count,1,0.8075378
+PD9694a,13_3,Area + nuclei count,1,0.92503305
+PD9694a,11_2,Area + nuclei count,1,0.52060614
+PD9694a,12_2,Area + nuclei count,1,0.9340057
+PD9694a,11_4,Area + nuclei count,1,0.90858551
+PD9694a,10_3,Area + nuclei count,1,0.86603291
+PD9694a,10_4,Area + nuclei count,1,0.92581061
+PD9694a,10_1,Area + nuclei count,1,0.74666772
+PD9694a,0,Geometry + nuclei count,0,0.0042021273
+PD9694a,22,Geometry + nuclei count,0,0.017218867
+PD9694a,16,Geometry + nuclei count,0,0.095939077
+PD9694a,15,Geometry + nuclei count,0,0.16999329
+PD9694a,3,Geometry + nuclei count,0,0.230193
+PD9694a,4,Geometry + nuclei count,0,0.073932095
+PD9694a,17,Geometry + nuclei count,0,0.072072888
+PD9694a,5,Geometry + nuclei count,0,0.52134438
+PD9694a,14_2,Geometry + nuclei count,1,0.84844472
+PD9694a,24_1,Geometry + nuclei count,1,0.71313446
+PD9694a,25_3,Geometry + nuclei count,1,0.55555035
+PD9694a,13_2,Geometry + nuclei count,1,0.88097617
+PD9694a,12_3,Geometry + nuclei count,1,0.9623777
+PD9694a,11_1,Geometry + nuclei count,1,0.77086788
+PD9694a,12_1,Geometry + nuclei count,1,0.91341946
+PD9694a,13_3,Geometry + nuclei count,1,0.91898725
+PD9694a,11_2,Geometry + nuclei count,1,0.64913312
+PD9694a,12_2,Geometry + nuclei count,1,0.96823953
+PD9694a,11_4,Geometry + nuclei count,1,0.93333448
+PD9694a,10_3,Geometry + nuclei count,1,0.84211409
+PD9694a,10_4,Geometry + nuclei count,1,0.91733629
+PD9694a,10_1,Geometry + nuclei count,1,0.74535931
+PD9694a,0,Expression logistic,0,0.5126687
+PD9694a,22,Expression logistic,0,0.026379842
+PD9694a,16,Expression logistic,0,0.98747439
+PD9694a,15,Expression logistic,0,0.0064710472
+PD9694a,3,Expression logistic,0,0.34847619
+PD9694a,4,Expression logistic,0,0.62596717
+PD9694a,17,Expression logistic,0,0.99158433
+PD9694a,5,Expression logistic,0,0.98967395
+PD9694a,14_2,Expression logistic,1,0.86046942
+PD9694a,24_1,Expression logistic,1,0.65690153
+PD9694a,25_3,Expression logistic,1,0.55394692
+PD9694a,13_2,Expression logistic,1,0.99365166
+PD9694a,12_3,Expression logistic,1,0.99610172
+PD9694a,11_1,Expression logistic,1,0.99439572
+PD9694a,12_1,Expression logistic,1,0.97026226
+PD9694a,13_3,Expression logistic,1,0.83441311
+PD9694a,11_2,Expression logistic,1,0.89157072
+PD9694a,12_2,Expression logistic,1,0.99924673
+PD9694a,11_4,Expression logistic,1,0.82158035
+PD9694a,10_3,Expression logistic,1,0.80760575
+PD9694a,10_4,Expression logistic,1,0.97489008
+PD9694a,10_1,Expression logistic,1,0.98776829
+PD9694a,0,Expression neural,0,0.33651246
+PD9694a,22,Expression neural,0,0.0065939973
+PD9694a,16,Expression neural,0,0.99825074
+PD9694a,15,Expression neural,0,0.0026980669
+PD9694a,3,Expression neural,0,0.25277234
+PD9694a,4,Expression neural,0,0.63280921
+PD9694a,17,Expression neural,0,0.99802626
+PD9694a,5,Expression neural,0,0.99831259
+PD9694a,14_2,Expression neural,1,0.92837944
+PD9694a,24_1,Expression neural,1,0.67947486
+PD9694a,25_3,Expression neural,1,0.60719308
+PD9694a,13_2,Expression neural,1,0.99811938
+PD9694a,12_3,Expression neural,1,0.9991819
+PD9694a,11_1,Expression neural,1,0.99879548
+PD9694a,12_1,Expression neural,1,0.99090036
+PD9694a,13_3,Expression neural,1,0.8860906
+PD9694a,11_2,Expression neural,1,0.95254762
+PD9694a,12_2,Expression neural,1,0.99963363
+PD9694a,11_4,Expression neural,1,0.83400832
+PD9694a,10_3,Expression neural,1,0.91551653
+PD9694a,10_4,Expression neural,1,0.98877019
+PD9694a,10_1,Expression neural,1,0.9973911
+PD9694a,0,Spatial graph neural,0,0.78630719
+PD9694a,22,Spatial graph neural,0,0.080650222
+PD9694a,16,Spatial graph neural,0,0.98656484
+PD9694a,15,Spatial graph neural,0,0.015510041
+PD9694a,3,Spatial graph neural,0,0.13107942
+PD9694a,4,Spatial graph neural,0,0.6319127
+PD9694a,17,Spatial graph neural,0,0.99810011
+PD9694a,5,Spatial graph neural,0,0.99361655
+PD9694a,14_2,Spatial graph neural,1,0.98387801
+PD9694a,24_1,Spatial graph neural,1,0.78108234
+PD9694a,25_3,Spatial graph neural,1,0.77554381
+PD9694a,13_2,Spatial graph neural,1,0.99485554
+PD9694a,12_3,Spatial graph neural,1,0.99882945
+PD9694a,11_1,Spatial graph neural,1,0.99867164
+PD9694a,12_1,Spatial graph neural,1,0.9967422
+PD9694a,13_3,Spatial graph neural,1,0.7872713
+PD9694a,11_2,Spatial graph neural,1,0.96179145
+PD9694a,12_2,Spatial graph neural,1,0.99964723
+PD9694a,11_4,Spatial graph neural,1,0.9854548
+PD9694a,10_3,Spatial graph neural,1,0.82398821
+PD9694a,10_4,Spatial graph neural,1,0.99598874
+PD9694a,10_1,Spatial graph neural,1,0.98637923
+PD9694a,0,Shuffled graph neural,0,0.55209809
+PD9694a,22,Shuffled graph neural,0,0.11568338
+PD9694a,16,Shuffled graph neural,0,0.97935321
+PD9694a,15,Shuffled graph neural,0,0.018812911
+PD9694a,3,Shuffled graph neural,0,0.40894316
+PD9694a,4,Shuffled graph neural,0,0.81411241
+PD9694a,17,Shuffled graph neural,0,0.99019609
+PD9694a,5,Shuffled graph neural,0,0.97905447
+PD9694a,14_2,Shuffled graph neural,1,0.83357534
+PD9694a,24_1,Shuffled graph neural,1,0.53779865
+PD9694a,25_3,Shuffled graph neural,1,0.64492957
+PD9694a,13_2,Shuffled graph neural,1,0.99610907
+PD9694a,12_3,Shuffled graph neural,1,0.99315961
+PD9694a,11_1,Shuffled graph neural,1,0.99728422
+PD9694a,12_1,Shuffled graph neural,1,0.97832885
+PD9694a,13_3,Shuffled graph neural,1,0.87255273
+PD9694a,11_2,Shuffled graph neural,1,0.90438809
+PD9694a,12_2,Shuffled graph neural,1,0.99888438
+PD9694a,11_4,Shuffled graph neural,1,0.93311923
+PD9694a,10_3,Shuffled graph neural,1,0.81048225
+PD9694a,10_4,Shuffled graph neural,1,0.98907452
+PD9694a,10_1,Shuffled graph neural,1,0.99591266
+PD9694c,0,Training prevalence,0,0.63636364
+PD9694c,24,Training prevalence,0,0.63636364
+PD9694c,9,Training prevalence,0,0.63636364
+PD9694c,4,Training prevalence,0,0.63636364
+PD9694c,7,Training prevalence,0,0.63636364
+PD9694c,25,Training prevalence,0,0.63636364
+PD9694c,11,Training prevalence,0,0.63636364
+PD9694c,10,Training prevalence,0,0.63636364
+PD9694c,8,Training prevalence,0,0.63636364
+PD9694c,12,Training prevalence,0,0.63636364
+PD9694c,31,Training prevalence,0,0.63636364
+PD9694c,26,Training prevalence,0,0.63636364
+PD9694c,6,Training prevalence,0,0.63636364
+PD9694c,30,Training prevalence,0,0.63636364
+PD9694c,13,Training prevalence,0,0.63636364
+PD9694c,3_1,Training prevalence,0,0.63636364
+PD9694c,1,Training prevalence,0,0.63636364
+PD9694c,22_2,Training prevalence,1,0.63636364
+PD9694c,18_3,Training prevalence,1,0.63636364
+PD9694c,22_1,Training prevalence,1,0.63636364
+PD9694c,19_2,Training prevalence,1,0.63636364
+PD9694c,18_1,Training prevalence,1,0.63636364
+PD9694c,19_1,Training prevalence,1,0.63636364
+PD9694c,20_3,Training prevalence,1,0.63636364
+PD9694c,20_1,Training prevalence,1,0.63636364
+PD9694c,18_4,Training prevalence,1,0.63636364
+PD9694c,22_4,Training prevalence,1,0.63636364
+PD9694c,20_2,Training prevalence,1,0.63636364
+PD9694c,22_3,Training prevalence,1,0.63636364
+PD9694c,17_3,Training prevalence,1,0.63636364
+PD9694c,18_2,Training prevalence,1,0.63636364
+PD9694c,21_1,Training prevalence,1,0.63636364
+PD9694c,21_2,Training prevalence,1,0.63636364
+PD9694c,17_1,Training prevalence,1,0.63636364
+PD9694c,17_2,Training prevalence,1,0.63636364
+PD9694c,21_3,Training prevalence,1,0.63636364
+PD9694c,0,Coordinates only,0,0.4221864
+PD9694c,24,Coordinates only,0,0.50179586
+PD9694c,9,Coordinates only,0,0.5745699
+PD9694c,4,Coordinates only,0,0.26966643
+PD9694c,7,Coordinates only,0,0.18698721
+PD9694c,25,Coordinates only,0,0.80016165
+PD9694c,11,Coordinates only,0,0.86638033
+PD9694c,10,Coordinates only,0,0.71505465
+PD9694c,8,Coordinates only,0,0.60444109
+PD9694c,12,Coordinates only,0,0.85765203
+PD9694c,31,Coordinates only,0,0.94314296
+PD9694c,26,Coordinates only,0,0.84748206
+PD9694c,6,Coordinates only,0,0.17831778
+PD9694c,30,Coordinates only,0,0.76965334
+PD9694c,13,Coordinates only,0,0.84552199
+PD9694c,3_1,Coordinates only,0,0.21319874
+PD9694c,1,Coordinates only,0,0.18419728
+PD9694c,22_2,Coordinates only,1,0.92416771
+PD9694c,18_3,Coordinates only,1,0.32264757
+PD9694c,22_1,Coordinates only,1,0.95686678
+PD9694c,19_2,Coordinates only,1,0.47696176
+PD9694c,18_1,Coordinates only,1,0.2888852
+PD9694c,19_1,Coordinates only,1,0.57428468
+PD9694c,20_3,Coordinates only,1,0.77272173
+PD9694c,20_1,Coordinates only,1,0.66335715
+PD9694c,18_4,Coordinates only,1,0.23894652
+PD9694c,22_4,Coordinates only,1,0.93559045
+PD9694c,20_2,Coordinates only,1,0.73874139
+PD9694c,22_3,Coordinates only,1,0.96134104
+PD9694c,17_3,Coordinates only,1,0.43889072
+PD9694c,18_2,Coordinates only,1,0.38850998
+PD9694c,21_1,Coordinates only,1,0.44910299
+PD9694c,21_2,Coordinates only,1,0.35781564
+PD9694c,17_1,Coordinates only,1,0.57781175
+PD9694c,17_2,Coordinates only,1,0.51143067
+PD9694c,21_3,Coordinates only,1,0.36761377
+PD9694c,0,Area + nuclei count,0,0.80403386
+PD9694c,24,Area + nuclei count,0,0.064794156
+PD9694c,9,Area + nuclei count,0,0.26691976
+PD9694c,4,Area + nuclei count,0,0.92783346
+PD9694c,7,Area + nuclei count,0,0.14670941
+PD9694c,25,Area + nuclei count,0,0.35750726
+PD9694c,11,Area + nuclei count,0,0.18080535
+PD9694c,10,Area + nuclei count,0,0.056323149
+PD9694c,8,Area + nuclei count,0,0.82183572
+PD9694c,12,Area + nuclei count,0,0.0054822026
+PD9694c,31,Area + nuclei count,0,0.0023617116
+PD9694c,26,Area + nuclei count,0,0.34865534
+PD9694c,6,Area + nuclei count,0,0.10407178
+PD9694c,30,Area + nuclei count,0,0.68122446
+PD9694c,13,Area + nuclei count,0,0.050847937
+PD9694c,3_1,Area + nuclei count,0,0.62164914
+PD9694c,1,Area + nuclei count,0,0.39025638
+PD9694c,22_2,Area + nuclei count,1,0.99636054
+PD9694c,18_3,Area + nuclei count,1,0.92165793
+PD9694c,22_1,Area + nuclei count,1,0.99839057
+PD9694c,19_2,Area + nuclei count,1,0.92258623
+PD9694c,18_1,Area + nuclei count,1,0.97179447
+PD9694c,19_1,Area + nuclei count,1,0.87286067
+PD9694c,20_3,Area + nuclei count,1,0.90478346
+PD9694c,20_1,Area + nuclei count,1,0.79885568
+PD9694c,18_4,Area + nuclei count,1,0.92900518
+PD9694c,22_4,Area + nuclei count,1,0.99731807
+PD9694c,20_2,Area + nuclei count,1,0.92636
+PD9694c,22_3,Area + nuclei count,1,0.99116964
+PD9694c,17_3,Area + nuclei count,1,0.75540025
+PD9694c,18_2,Area + nuclei count,1,0.73889686
+PD9694c,21_1,Area + nuclei count,1,0.80487175
+PD9694c,21_2,Area + nuclei count,1,0.83713145
+PD9694c,17_1,Area + nuclei count,1,0.89240802
+PD9694c,17_2,Area + nuclei count,1,0.83601305
+PD9694c,21_3,Area + nuclei count,1,0.97183606
+PD9694c,0,Geometry + nuclei count,0,0.66007471
+PD9694c,24,Geometry + nuclei count,0,0.046888385
+PD9694c,9,Geometry + nuclei count,0,0.33488679
+PD9694c,4,Geometry + nuclei count,0,0.88866025
+PD9694c,7,Geometry + nuclei count,0,0.10628541
+PD9694c,25,Geometry + nuclei count,0,0.52400258
+PD9694c,11,Geometry + nuclei count,0,0.31103365
+PD9694c,10,Geometry + nuclei count,0,0.10145989
+PD9694c,8,Geometry + nuclei count,0,0.86284605
+PD9694c,12,Geometry + nuclei count,0,0.012746976
+PD9694c,31,Geometry + nuclei count,0,0.014279488
+PD9694c,26,Geometry + nuclei count,0,0.54184109
+PD9694c,6,Geometry + nuclei count,0,0.082072494
+PD9694c,30,Geometry + nuclei count,0,0.82866065
+PD9694c,13,Geometry + nuclei count,0,0.10552265
+PD9694c,3_1,Geometry + nuclei count,0,0.45414734
+PD9694c,1,Geometry + nuclei count,0,0.1863841
+PD9694c,22_2,Geometry + nuclei count,1,0.99840013
+PD9694c,18_3,Geometry + nuclei count,1,0.85780789
+PD9694c,22_1,Geometry + nuclei count,1,0.99943478
+PD9694c,19_2,Geometry + nuclei count,1,0.89800316
+PD9694c,18_1,Geometry + nuclei count,1,0.92775288
+PD9694c,19_1,Geometry + nuclei count,1,0.86836101
+PD9694c,20_3,Geometry + nuclei count,1,0.9215082
+PD9694c,20_1,Geometry + nuclei count,1,0.80625185
+PD9694c,18_4,Geometry + nuclei count,1,0.83663882
+PD9694c,22_4,Geometry + nuclei count,1,0.99872769
+PD9694c,20_2,Geometry + nuclei count,1,0.92500861
+PD9694c,22_3,Geometry + nuclei count,1,0.99708941
+PD9694c,17_3,Geometry + nuclei count,1,0.63125171
+PD9694c,18_2,Geometry + nuclei count,1,0.62483374
+PD9694c,21_1,Geometry + nuclei count,1,0.79617938
+PD9694c,21_2,Geometry + nuclei count,1,0.79915325
+PD9694c,17_1,Geometry + nuclei count,1,0.84571085
+PD9694c,17_2,Geometry + nuclei count,1,0.77489571
+PD9694c,21_3,Geometry + nuclei count,1,0.95534367
+PD9694c,0,Expression logistic,0,0.029780442
+PD9694c,24,Expression logistic,0,0.082360524
+PD9694c,9,Expression logistic,0,0.53853423
+PD9694c,4,Expression logistic,0,0.145074
+PD9694c,7,Expression logistic,0,0.49433854
+PD9694c,25,Expression logistic,0,0.25097828
+PD9694c,11,Expression logistic,0,0.28613378
+PD9694c,10,Expression logistic,0,0.18424711
+PD9694c,8,Expression logistic,0,0.87186818
+PD9694c,12,Expression logistic,0,0.0050330902
+PD9694c,31,Expression logistic,0,0.47433642
+PD9694c,26,Expression logistic,0,0.78708966
+PD9694c,6,Expression logistic,0,0.46755824
+PD9694c,30,Expression logistic,0,0.61545188
+PD9694c,13,Expression logistic,0,0.046311713
+PD9694c,3_1,Expression logistic,0,0.7594372
+PD9694c,1,Expression logistic,0,0.98966934
+PD9694c,22_2,Expression logistic,1,0.82954339
+PD9694c,18_3,Expression logistic,1,0.35368634
+PD9694c,22_1,Expression logistic,1,0.75908121
+PD9694c,19_2,Expression logistic,1,0.47786911
+PD9694c,18_1,Expression logistic,1,0.88194069
+PD9694c,19_1,Expression logistic,1,0.72127331
+PD9694c,20_3,Expression logistic,1,0.58547361
+PD9694c,20_1,Expression logistic,1,0.15588505
+PD9694c,18_4,Expression logistic,1,0.87983908
+PD9694c,22_4,Expression logistic,1,0.90243581
+PD9694c,20_2,Expression logistic,1,0.64863239
+PD9694c,22_3,Expression logistic,1,0.87595238
+PD9694c,17_3,Expression logistic,1,0.21934273
+PD9694c,18_2,Expression logistic,1,0.51988711
+PD9694c,21_1,Expression logistic,1,0.98861629
+PD9694c,21_2,Expression logistic,1,0.50912529
+PD9694c,17_1,Expression logistic,1,0.13401339
+PD9694c,17_2,Expression logistic,1,0.44871832
+PD9694c,21_3,Expression logistic,1,0.68173957
+PD9694c,0,Expression neural,0,0.014268074
+PD9694c,24,Expression neural,0,0.051905764
+PD9694c,9,Expression neural,0,0.50976047
+PD9694c,4,Expression neural,0,0.10269131
+PD9694c,7,Expression neural,0,0.48665303
+PD9694c,25,Expression neural,0,0.20151331
+PD9694c,11,Expression neural,0,0.21901769
+PD9694c,10,Expression neural,0,0.1413924
+PD9694c,8,Expression neural,0,0.90378007
+PD9694c,12,Expression neural,0,0.0022555913
+PD9694c,31,Expression neural,0,0.4580453
+PD9694c,26,Expression neural,0,0.82452404
+PD9694c,6,Expression neural,0,0.44530372
+PD9694c,30,Expression neural,0,0.6354333
+PD9694c,13,Expression neural,0,0.024484309
+PD9694c,3_1,Expression neural,0,0.79781753
+PD9694c,1,Expression neural,0,0.99530977
+PD9694c,22_2,Expression neural,1,0.86388032
+PD9694c,18_3,Expression neural,1,0.33005854
+PD9694c,22_1,Expression neural,1,0.79882233
+PD9694c,19_2,Expression neural,1,0.47226503
+PD9694c,18_1,Expression neural,1,0.91529644
+PD9694c,19_1,Expression neural,1,0.74153042
+PD9694c,20_3,Expression neural,1,0.6008865
+PD9694c,20_1,Expression neural,1,0.10325926
+PD9694c,18_4,Expression neural,1,0.91540807
+PD9694c,22_4,Expression neural,1,0.93193108
+PD9694c,20_2,Expression neural,1,0.67519911
+PD9694c,22_3,Expression neural,1,0.90449333
+PD9694c,17_3,Expression neural,1,0.17047287
+PD9694c,18_2,Expression neural,1,0.50721974
+PD9694c,21_1,Expression neural,1,0.99535334
+PD9694c,21_2,Expression neural,1,0.48668972
+PD9694c,17_1,Expression neural,1,0.09013567
+PD9694c,17_2,Expression neural,1,0.41921723
+PD9694c,21_3,Expression neural,1,0.69844288
+PD9694c,0,Spatial graph neural,0,0.074808295
+PD9694c,24,Spatial graph neural,0,0.076400816
+PD9694c,9,Spatial graph neural,0,0.72938419
+PD9694c,4,Spatial graph neural,0,0.34452209
+PD9694c,7,Spatial graph neural,0,0.58822555
+PD9694c,25,Spatial graph neural,0,0.15844502
+PD9694c,11,Spatial graph neural,0,0.14572891
+PD9694c,10,Spatial graph neural,0,0.32226846
+PD9694c,8,Spatial graph neural,0,0.873319
+PD9694c,12,Spatial graph neural,0,0.0057077224
+PD9694c,31,Spatial graph neural,0,0.3916923
+PD9694c,26,Spatial graph neural,0,0.72597082
+PD9694c,6,Spatial graph neural,0,0.66411965
+PD9694c,30,Spatial graph neural,0,0.46065369
+PD9694c,13,Spatial graph neural,0,0.054567429
+PD9694c,3_1,Spatial graph neural,0,0.85036322
+PD9694c,1,Spatial graph neural,0,0.99376822
+PD9694c,22_2,Spatial graph neural,1,0.83945404
+PD9694c,18_3,Spatial graph neural,1,0.34495013
+PD9694c,22_1,Spatial graph neural,1,0.84693449
+PD9694c,19_2,Spatial graph neural,1,0.42790567
+PD9694c,18_1,Spatial graph neural,1,0.96343595
+PD9694c,19_1,Spatial graph neural,1,0.63177763
+PD9694c,20_3,Spatial graph neural,1,0.3616588
+PD9694c,20_1,Spatial graph neural,1,0.081124108
+PD9694c,18_4,Spatial graph neural,1,0.88733347
+PD9694c,22_4,Spatial graph neural,1,0.89889285
+PD9694c,20_2,Spatial graph neural,1,0.62809442
+PD9694c,22_3,Spatial graph neural,1,0.88054063
+PD9694c,17_3,Spatial graph neural,1,0.19898477
+PD9694c,18_2,Spatial graph neural,1,0.43527185
+PD9694c,21_1,Spatial graph neural,1,0.99364131
+PD9694c,21_2,Spatial graph neural,1,0.59567718
+PD9694c,17_1,Spatial graph neural,1,0.22430056
+PD9694c,17_2,Spatial graph neural,1,0.40019269
+PD9694c,21_3,Spatial graph neural,1,0.81551531
+PD9694c,0,Shuffled graph neural,0,0.037923098
+PD9694c,24,Shuffled graph neural,0,0.098458261
+PD9694c,9,Shuffled graph neural,0,0.58401467
+PD9694c,4,Shuffled graph neural,0,0.1859312
+PD9694c,7,Shuffled graph neural,0,0.4836646
+PD9694c,25,Shuffled graph neural,0,0.27293719
+PD9694c,11,Shuffled graph neural,0,0.32669375
+PD9694c,10,Shuffled graph neural,0,0.21393498
+PD9694c,8,Shuffled graph neural,0,0.88505803
+PD9694c,12,Shuffled graph neural,0,0.0057034869
+PD9694c,31,Shuffled graph neural,0,0.48483259
+PD9694c,26,Shuffled graph neural,0,0.78326177
+PD9694c,6,Shuffled graph neural,0,0.50400746
+PD9694c,30,Shuffled graph neural,0,0.70263204
+PD9694c,13,Shuffled graph neural,0,0.0525438
+PD9694c,3_1,Shuffled graph neural,0,0.7858646
+PD9694c,1,Shuffled graph neural,0,0.9917259
+PD9694c,22_2,Shuffled graph neural,1,0.89055674
+PD9694c,18_3,Shuffled graph neural,1,0.38037781
+PD9694c,22_1,Shuffled graph neural,1,0.749623
+PD9694c,19_2,Shuffled graph neural,1,0.53760468
+PD9694c,18_1,Shuffled graph neural,1,0.88783115
+PD9694c,19_1,Shuffled graph neural,1,0.69198556
+PD9694c,20_3,Shuffled graph neural,1,0.59147357
+PD9694c,20_1,Shuffled graph neural,1,0.2034647
+PD9694c,18_4,Shuffled graph neural,1,0.90009378
+PD9694c,22_4,Shuffled graph neural,1,0.90873907
+PD9694c,20_2,Shuffled graph neural,1,0.6820555
+PD9694c,22_3,Shuffled graph neural,1,0.92135257
+PD9694c,17_3,Shuffled graph neural,1,0.25614711
+PD9694c,18_2,Shuffled graph neural,1,0.52497058
+PD9694c,21_1,Shuffled graph neural,1,0.99152482
+PD9694c,21_2,Shuffled graph neural,1,0.59726871
+PD9694c,17_1,Shuffled graph neural,1,0.14948792
+PD9694c,17_2,Shuffled graph neural,1,0.50550078
+PD9694c,21_3,Shuffled graph neural,1,0.70033449
