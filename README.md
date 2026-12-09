@@ -101,6 +101,10 @@ See [Related publications and scope](LITERATURE.md) for published methods and da
 
 The [spatial pathology audit CLI](spatial_audit/README.md) runs alignment checks, modality and spatial controls, and geometry sensitivity analyses. Each run produces a browser-readable review report and exportable results. The [checked example outputs](examples/spatial_audit) use the public BaSISS and HER2ST cohorts.
 
+## Dental radiograph adaptation
+
+The [DENTEX pilot](dental/README.md) reuses the spatial audit workflow for radiograph-held-out classification and includes a blinded reviewer form and aggregate metrics.
+
 ## Research roadmap
 
 | Milestone | Design |
