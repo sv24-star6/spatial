@@ -97,6 +97,10 @@ The [integration report](extensions/README.md) covers DAPI registration and benc
 
 See [Related publications and scope](LITERATURE.md) for published methods and datasets that overlap with this benchmark.
 
+## Command-line audit and browser report
+
+The [spatial pathology audit CLI](spatial_audit/README.md) runs alignment checks, modality and spatial controls, and geometry sensitivity analyses. Each run produces a browser-readable review report and exportable results. The [checked example outputs](examples/spatial_audit) use the public BaSISS and HER2ST cohorts.
+
 ## Research roadmap
 
 | Milestone | Design |

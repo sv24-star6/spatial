@@ -1,0 +1,4 @@
+section,spots,out_of_bounds,landmarks,landmark_rmse_px,status
+A1,303,0,0,,landmark alignment unverified
+G2,160,0,0,,landmark alignment unverified
+H1,187,0,0,,landmark alignment unverified

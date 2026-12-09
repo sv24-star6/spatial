@@ -1,0 +1,7 @@
+model,folds,macro_auroc,macro_average_precision,overlap_folds,overlap_macro_auroc
+expression,2,0.7004368,0.7464965,2,0.4425223
+image,2,0.8611096,0.8606966,2,0.9782366
+geometry,2,0.9690402,0.9671056,2,0.7734375
+joint,2,0.8085471,0.7773983,2,0.8822545
+joint spatial,2,0.8611096,0.8518606,2,0.9564732
+joint shuffled,2,0.8233083,0.8347884,2,0.7639509

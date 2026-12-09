@@ -1,0 +1,172 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>BaSISS · invasive versus in situ</title>
+<style>
+body{max-width:1100px;margin:auto;padding:28px;color:#202b33;font:16px/1.5 system-ui;background:#f6f8fa}
+h1,h2,h3{line-height:1.2}table{border-collapse:collapse;background:white;width:100%;font-size:.9rem}
+td,th{padding:.55rem;border-bottom:1px solid #d5dee4;text-align:left}
+.scroll{overflow:auto}article{padding:15px;background:white;border:1px solid #d5dee4;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+img{max-width:100%;height:auto}label{display:block;margin:.6rem 0}
+textarea,select,button{max-width:100%;font:inherit}textarea{width:96%}button{padding:.35rem .7rem}
+</style><main><h1>BaSISS · invasive versus in situ</h1>
+<p>Folds hold out tissue sections. Patients can appear on both sides of this analysis. Label 0 and label 1 follow the dataset definition in the run documentation.</p>
+<h2>Performance</h2><p>Macro averages give each scorable held-out fold equal weight.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>folds</th>
+      <th>macro_auroc</th>
+      <th>macro_average_precision</th>
+      <th>overlap_folds</th>
+      <th>overlap_macro_auroc</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>expression</td>
+      <td>2</td>
+      <td>0.700</td>
+      <td>0.746</td>
+      <td>2</td>
+      <td>0.443</td>
+    </tr>
+    <tr>
+      <td>image</td>
+      <td>2</td>
+      <td>0.861</td>
+      <td>0.861</td>
+      <td>2</td>
+      <td>0.978</td>
+    </tr>
+    <tr>
+      <td>geometry</td>
+      <td>2</td>
+      <td>0.969</td>
+      <td>0.967</td>
+      <td>2</td>
+      <td>0.773</td>
+    </tr>
+    <tr>
+      <td>joint</td>
+      <td>2</td>
+      <td>0.809</td>
+      <td>0.777</td>
+      <td>2</td>
+      <td>0.882</td>
+    </tr>
+    <tr>
+      <td>joint spatial</td>
+      <td>2</td>
+      <td>0.861</td>
+      <td>0.852</td>
+      <td>2</td>
+      <td>0.956</td>
+    </tr>
+    <tr>
+      <td>joint shuffled</td>
+      <td>2</td>
+      <td>0.823</td>
+      <td>0.835</td>
+      <td>2</td>
+      <td>0.764</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Sampling sensitivity</h2><p>geom_area, geom_nuclei</p>
+<p>Overlap estimates balance labels within strata defined by training-fold medians. Regions
+outside strata containing both labels receive zero weight. Fold-specific metrics and retained counts are in <code>metrics.csv</code>.</p>
+<h2>Alignment</h2><div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>section</th>
+      <th>spots</th>
+      <th>out_of_bounds</th>
+      <th>landmarks</th>
+      <th>landmark_rmse_px</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PD9694a</td>
+      <td>22</td>
+      <td>0</td>
+      <td>0</td>
+      <td>None</td>
+      <td>landmark alignment unverified</td>
+    </tr>
+    <tr>
+      <td>PD9694c</td>
+      <td>36</td>
+      <td>0</td>
+      <td>0</td>
+      <td>None</td>
+      <td>landmark alignment unverified</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Review examples</h2>
+<p>One high-error example per selected section. This set is for inspecting disagreements.
+Reference labels and probabilities start hidden. Save assessments before closing the page.
+The data are embedded in this file, so the reveal is a presentation feature.</p>
+<p><button type="button" id="export">Download recorded reviews</button></p>
+<div class="cards"><article id="case-0"><h3>PD9694a · 10_3</h3>
+<p>Image unavailable. The spot key and pixel coordinates identify this example.</p><p>Pixel centre (8102.9, 9366.1)</p>
+<label>Review assessment
+<select><option value="">Select an assessment</option><option>Supports label 0</option>
+<option>Supports label 1</option><option>Mixed tissue</option><option>Uncertain morphology</option>
+<option>Registration concern</option><option>Other</option></select></label>
+<label>Reason <textarea rows="2"></textarea></label>
+<button type="button" class="reveal" disabled>Reveal reference and model</button>
+<p class="reveal-result" aria-live="polite"></p></article><article id="case-1"><h3>PD9694c · 31</h3>
+<p>Image unavailable. The spot key and pixel coordinates identify this example.</p><p>Pixel centre (5602.8, 3082.5)</p>
+<label>Review assessment
+<select><option value="">Select an assessment</option><option>Supports label 0</option>
+<option>Supports label 1</option><option>Mixed tissue</option><option>Uncertain morphology</option>
+<option>Registration concern</option><option>Other</option></select></label>
+<label>Reason <textarea rows="2"></textarea></label>
+<button type="button" class="reveal" disabled>Reveal reference and model</button>
+<p class="reveal-result" aria-live="polite"></p></article></div></main>
+<script id="records" type="application/json">[{"patient": "PD9694", "section": "PD9694a", "spot": "10_3", "x": 8102.91822847, "y": 9366.14714505, "label": 1, "probability": 6e-06}, {"patient": "PD9694", "section": "PD9694c", "spot": "31", "x": 5602.81102655, "y": 3082.48127265, "label": 0, "probability": 0.999994}]</script><script>
+const cases = JSON.parse(document.getElementById('records').textContent);
+const drafts = cases.map(() => ({decision:'', reason:'', revealed:false, preRevealDecision:'', preRevealReason:''}));
+cases.forEach((item, i) => {
+  const el = document.getElementById('case-' + i);
+  const select = el.querySelector('select'), reason = el.querySelector('textarea');
+  const reveal = el.querySelector('.reveal');
+  const refresh = () => {
+    drafts[i].decision = select.value;
+    drafts[i].reason = reason.value;
+    reveal.disabled = !select.value || drafts[i].revealed;
+  };
+  select.onchange = refresh;
+  reason.oninput = refresh;
+  reveal.onclick = () => {
+    drafts[i].preRevealDecision = drafts[i].decision;
+    drafts[i].preRevealReason = drafts[i].reason;
+    drafts[i].revealed = true;
+    el.querySelector('.reveal-result').textContent =
+      'Reference label ' + item.label + ' · spatial model probability of label 1: ' + item.probability.toFixed(3);
+    refresh();
+  };
+});
+document.getElementById('export').onclick = () => {
+  const quote = x => {
+    const value = String(x);
+    return '"' + (/^[=+@\-\t\r]/.test(value) ? "'" : "") + value.replaceAll('"','""') + '"';
+  };
+  const rows = [['patient','section','spot','assessment','reason','revealed',
+                 'pre_reveal_assessment','pre_reveal_reason']];
+  cases.forEach((x,i) => {
+    const d=drafts[i];
+    if(d.decision) rows.push([x.patient,x.section,x.spot,d.decision,d.reason,d.revealed,
+                               d.preRevealDecision,d.preRevealReason]);
+  });
+  const url=URL.createObjectURL(new Blob([rows.map(r=>r.map(quote).join(',')).join('\n')],
+                                         {type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a');
+  a.href=url; a.download='reviews.csv'; a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+</script></html>
