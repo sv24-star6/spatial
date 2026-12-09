@@ -1,0 +1,7 @@
+parent_candidate,child,gained_loci,equally_close_parents
+wt,grey,"AP3B22,ARHGEF28,CCDC105,CREBBP,KCNT1,NOB1,OXSM,PQLC2,RELA,SF3B1,STUB1",1
+blue,green,KIAA0652,1
+blue,purple,"AMZ1,DSEL,EMILIN2,FZD4,KIF14,PTEN1,TMEM8A,ZNF468",1
+grey,blue,"CKAP5,LRP1B",1
+orange,red,PTEN2,1
+grey,orange,"DENND1A,PLXNA2",1

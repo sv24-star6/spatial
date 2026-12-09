@@ -1,0 +1,13 @@
+held_out_section,model,auroc,average_precision,regions
+PD9694a,Expression,0.7321429,0.8216749,22
+PD9694a,Geometry,1,1,22
+PD9694a,DAPI texture,0.9017857,0.9483861,22
+PD9694a,DAPI + expression,0.8214286,0.8091331,22
+PD9694a,Expression + geometry,0.8571429,0.9139088,22
+PD9694a,DAPI + expression + geometry,0.9553571,0.9721957,22
+PD9694c,Expression,0.6873065,0.6726611,36
+PD9694c,Geometry,0.9164087,0.9195943,36
+PD9694c,DAPI texture,0.8204334,0.7730071,36
+PD9694c,DAPI + expression,0.7832817,0.7325984,36
+PD9694c,Expression + geometry,0.7770898,0.7791328,36
+PD9694c,DAPI + expression + geometry,0.8359133,0.8320717,36

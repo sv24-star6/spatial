@@ -1,0 +1,132 @@
+[
+  {
+    "file": "Exp_PD9694a.tif",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/DAPI_background/Exp_PD9694a.tif",
+    "groups": [
+      "image"
+    ],
+    "bytes": 949698155,
+    "sha256": "526d0a89c4e6930ec8a8cfacbdd99175739929166a139db93089f18782655333"
+  },
+  {
+    "file": "Exp_PD9694a_path.svg",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/regions/Exp_PD9694a_path.svg",
+    "groups": [
+      "image",
+      "atlas"
+    ],
+    "bytes": 434605,
+    "sha256": "6fc202a8a7607cd7a0b93450cde9beea21b1b9cd6c0047099fe13d9f8e7bcc15"
+  },
+  {
+    "file": "PD9694a_expression_nuclei_annot.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/generated_data/sc_iss_annotations/PD9694a_expression_nuclei_annot.csv",
+    "groups": [
+      "image",
+      "atlas"
+    ],
+    "bytes": 16175663,
+    "sha256": "cba4f848d9f28a0b34c5bbe340c83996b85e2f284846fce427a7b60cc0cb2e84"
+  },
+  {
+    "file": "PD9694a_expression_expression_per_nucleus.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/generated_data/sc_iss_annotations/PD9694a_expression_expression_per_nucleus.csv",
+    "groups": [
+      "atlas"
+    ],
+    "bytes": 22718920,
+    "sha256": "e73b12547b7d0cf7cbac57746fc848e10b913a494175eca8d52b1851499b02df"
+  },
+  {
+    "file": "Exp_PD9694c.tif",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/DAPI_background/Exp_PD9694c.tif",
+    "groups": [
+      "image"
+    ],
+    "bytes": 679021546,
+    "sha256": "f008c65836043773cc7913f8f8a9d2abb2bb8374b3240208edfa514ef6ac6fd7"
+  },
+  {
+    "file": "Exp_PD9694c_path.svg",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/regions/Exp_PD9694c_path.svg",
+    "groups": [
+      "image",
+      "atlas"
+    ],
+    "bytes": 739044,
+    "sha256": "0989b78f6d27f5e28cf590fdedbcb6386ab432491a7c9d78a47169271fc82d5d"
+  },
+  {
+    "file": "PD9694c_expression_nuclei_annot.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/generated_data/sc_iss_annotations/PD9694c_expression_nuclei_annot.csv",
+    "groups": [
+      "image",
+      "atlas"
+    ],
+    "bytes": 17812167,
+    "sha256": "80554ef0e1d69084964631852513f7fb018a896dda5247c97c2c7f7587b8e302"
+  },
+  {
+    "file": "PD9694c_expression_expression_per_nucleus.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/generated_data/sc_iss_annotations/PD9694c_expression_expression_per_nucleus.csv",
+    "groups": [
+      "atlas"
+    ],
+    "bytes": 16556967,
+    "sha256": "a675752117c3b87729876918c4f891f5964fcc03ee14ec7bf6b8eeaf29a6703f"
+  },
+  {
+    "file": "gene_rename_table_temp_annot.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/scRNA/gene_rename_table_temp_annot.csv",
+    "groups": [
+      "atlas"
+    ],
+    "bytes": 5406,
+    "sha256": "8d75b27815dea53cfd138653986221000f566a5354faa8facbac139d2d157718"
+  },
+  {
+    "file": "atlas.tar.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176078/suppl/GSE176078_Wu_etal_2021_BRCA_scRNASeq.tar.gz",
+    "groups": [
+      "atlas"
+    ],
+    "bytes": 558829202,
+    "sha256": "c64894a9d50ec8af645b97e3e2685bde9389da24ef0004e9f66f9114c6474f57"
+  },
+  {
+    "file": "PD9694_tree.csv",
+    "url": "https://raw.githubusercontent.com/gerstung-lab/BaSISS/6ec6725ef1c875f45c2c83be7348e14f73d087cc/data/PD9694_tree.csv",
+    "groups": [
+      "clones"
+    ],
+    "bytes": 1210,
+    "sha256": "49d7678489c1abe133306aa7c9e05ef1dbe6b1ac529956c8b29f3cf78c000755"
+  },
+  {
+    "file": "PD9694_genome_data_dec_2020.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/WGS/PD9694_genome_data_dec_2020.csv",
+    "groups": [
+      "clones"
+    ],
+    "bytes": 9725,
+    "sha256": "1c3a3be2c58daea9cdf97acfbff99a542eaf8325210b52a9f940c311c53263da"
+  },
+  {
+    "file": "PD9694_lcm_reads.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/LCM/PD9694_lcm_reads.csv",
+    "groups": [
+      "clones"
+    ],
+    "bytes": 11807,
+    "sha256": "6f3fd83fc132b4a24207d073f09ab6e035789dedca398a05ed9531e0793ce665"
+  },
+  {
+    "file": "PD9694_lcm_positions.csv",
+    "url": "https://ftp.sanger.ac.uk/pub/cancer/LomakinEtAl_BaSISS/submission/external_data/PD9694/LCM/PD9694_lcm_positions.csv",
+    "groups": [
+      "clones"
+    ],
+    "bytes": 1856,
+    "sha256": "8b7f4aa2d7fee26bc1c5b27c6a8eda0dc5a510502edee9f9dd881951ae0d62b5"
+  }
+]

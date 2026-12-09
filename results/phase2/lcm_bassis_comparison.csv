@@ -1,0 +1,10 @@
+WGS_sample,top_tumour_clone,top_tumour_fraction,tissue_id,histo_region,spatial_rship,total_tumour_fraction,x,y,bassis_clone_index,bassis_clone,confidence_subset,dominant_clone_match
+PD9694a_lo0001,orange,0.7749262,PD9694a,0,high,0.8521681,20432.93,3121.906,5,orange,True,True
+PD9694a_lo0011,red,0.9349239,PD9694a,3,high,0.9673365,19235.06,22678.3,4,red,True,True
+PD9694a_lo0017,red,0.6742103,PD9694a,14_2,medium,0.92712,12154.47,29757.3,4,red,True,True
+PD9694c_lo0001,purple,0.6518616,PD9694c,10,low,0.7694418,14751.15,7557.898,2,purple,False,True
+PD9694c_lo0003,purple,0.908681,PD9694c,25,low,0.9350187,12262.85,8126.838,2,purple,False,True
+PD9694c_lo0005,purple,0.6784485,PD9694c,22_4,medium,0.7209274,5577.054,8379.732,2,purple,True,True
+PD9694c_lo0006,purple,0.8072683,PD9694c,22_1,medium,0.8542906,3890.325,4661.208,2,purple,True,True
+PD9694c_lo0012,green,0.9521748,PD9694c,0,high,0.954621,19689.09,18220.6,1,green,True,True
+PD9694c_lo0019,purple,0.8148721,PD9694c,18_2,medium,0.8792233,21158.22,12651.27,2,purple,True,True

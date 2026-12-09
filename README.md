@@ -91,7 +91,11 @@ python benchmark.py
 
 The dataset files in this repository are derived tables. The public source files are retrieved separately by the preparation script.
 
-## Next research phase
+## Multimodal extension
+
+The [integration report](extensions/README.md) covers DAPI registration and benchmarking, spatial transfer from a 26-donor single-cell atlas, and clone reconstruction and microdissection concordance. It includes results and reproduction commands. The transformer and masked-modality benchmarks await independent patients with a compatible labelled endpoint.
+
+## Research roadmap
 
 | Milestone | Design |
 |---|---|

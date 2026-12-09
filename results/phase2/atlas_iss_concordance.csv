@@ -1,0 +1,3 @@
+section,joined_nuclei,mapped_nuclei,labelled_binary_nuclei,epithelial_vs_stromal_auroc,balanced_accuracy_at_half,regions_with_10_labelled_nuclei,region_epithelial_fraction_mae,region_epithelial_fraction_spearman
+PD9694a,119136,9741,5954,0.9999608,0.9983211,17,0.005948019,0.995098
+PD9694c,86853,2975,1272,0.9998635,0.9949352,24,0.01469793,0.9812963
