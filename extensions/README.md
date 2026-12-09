@@ -51,7 +51,11 @@ The analysis fitted normal and clone mixture weights to independently measured l
 
 The LCM comparison uses a separate DNA measurement from the same patient and shared published genotype anchors. The original study also used these LCM data for validation. The bootstrap intervals reflect locus sensitivity under the fitted mixture model. They do not account for spatial mismatch, anchor uncertainty, or independent-patient variability.
 
-## Graph transformer and masked reconstruction readiness
+## Patient-held-out follow-up
+
+The [independent HER2 cohort benchmark](../transformer/README.md) now reports graph-transformer and masked-modality results. The design notes below explain the limitations of using the original BaSISS cases for these tests.
+
+### Design for the BaSISS analyses
 
 The current analysis has one patient with matched DAPI, expression and a common DCIS/invasive ROI endpoint. The other BaSISS case contributes tissue-region immune counts with different histology categories. Atlas reference donors have no paired images for this endpoint. This setup cannot support a patient-held-out transformer comparison or a patient-held-out masked-modality test. A published [nine-patient breast Visium study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11655296/) provides a candidate for additional benchmarking, with tumour vs microenvironment spot annotations that would need endpoint harmonisation.
 

@@ -93,7 +93,7 @@ The dataset files in this repository are derived tables. The public source files
 
 ## Multimodal extension
 
-The [integration report](extensions/README.md) covers DAPI registration and benchmarking, spatial transfer from a 26-donor single-cell atlas, and clone reconstruction and microdissection concordance. It includes results and reproduction commands. The transformer and masked-modality benchmarks await independent patients with a compatible labelled endpoint.
+The [integration report](extensions/README.md) covers DAPI registration and benchmarking, spatial transfer from a 26-donor single-cell atlas, and clone reconstruction and microdissection concordance. It includes results and reproduction commands. The [patient-held-out follow-up](transformer/README.md) uses an independent HER2-positive cohort to benchmark a graph transformer and conditional masked-modality reconstruction.
 
 ## Research roadmap
 
