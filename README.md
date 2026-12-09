@@ -95,6 +95,8 @@ The dataset files in this repository are derived tables. The public source files
 
 The [integration report](extensions/README.md) covers DAPI registration and benchmarking, spatial transfer from a 26-donor single-cell atlas, and clone reconstruction and microdissection concordance. It includes results and reproduction commands. The [patient-held-out follow-up](transformer/README.md) uses an independent HER2-positive cohort to benchmark a graph transformer and conditional masked-modality reconstruction.
 
+See [Related publications and scope](LITERATURE.md) for published methods and datasets that overlap with this benchmark.
+
 ## Research roadmap
 
 | Milestone | Design |
@@ -102,7 +104,7 @@ The [integration report](extensions/README.md) covers DAPI registration and benc
 | Image integration | Register raw H&E or DAPI imagery to the spatial region framework. Verify tissue alignment and orientation against reference landmarks. Compare image embeddings with expression, geometry, and joint models. Keep registration and image processing blind to the held-out labels where possible. |
 | Single-cell integration | Add the public breast cancer scRNA-seq reference (GSE176078) and map cell states onto spatial profiles. Quantify uncertainty and benchmark the inferred composition against available measured labels. Document the independent reference donors and assay differences. |
 | Clonal reconstruction | Reconstruct clone relationships from mutation-level measurements where access and quality allow, map clone proportions, and compare with deposited BaSISS assignments. Use independent genomic or microdissection evidence where available. |
-| Graph transformer and generative model | Once enough independent cases are available, benchmark a graph transformer with expression and image embeddings. Test masked-modality reconstruction as a separate generative task. Use patient-held-out splits, matched small-model controls, spatially shuffled graphs and modality ablations. |
+| Graph transformer and generative model | The [HER2 cohort benchmark](transformer/README.md) reports the patient-held-out classifier and separate masked-modality task, including shuffled graphs and modality ablations. A clone-aware multi-patient benchmark remains a follow-up. |
 | Clinical and experimental interpretation | Take model errors and spatial overlays to a pathologist and experimental collaborator. Ask whether the maps align with tissue morphology, identify patterns attributable to region selection, and agree on any follow-up assays. |
 
 ## Sources

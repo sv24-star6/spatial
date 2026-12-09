@@ -60,6 +60,8 @@ For the eight-patient endpoint, the joint spatial graph outperformed joint logis
 
 The spatial Gaussian decoder did not improve RMSE over the training mean in either direction. Its nominal 90% intervals covered 81.0% of masked expression values and 77.8% of masked image features, on average across patients. The spatial model had the largest mean feature correlation for masked image texture (0.271), indicating some within-patient pattern recovery despite worse absolute error and interval coverage.
 
+For comparisons with published HER2ST, graph and masked-reconstruction work, see [Related publications and scope](../LITERATURE.md).
+
 ## Interpretation
 
 This is a retrospective benchmark on an independent cohort with different assays from BaSISS. The eight-patient task tests carcinoma against other annotated tissue. The closer invasive versus in situ endpoint has only three patients, and its folds are sensitive to between-patient and staining differences. Evaluation uses author annotations rather than independent clinical outcomes. Image patch descriptors provide a compact baseline for this study and do not test a pretrained pathology foundation model. The current data do not provide matched genomic clone labels for evaluating patient-held-out clone reconstruction.
